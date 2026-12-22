@@ -98,7 +98,7 @@ C_RESET="\\[\\033[0m\\]"
 sign="\$"
 user_color="$C_YELLOW"
 case "$USER" in
-    slam|tessarotto)
+    slam|filippo.tessarotto)
         user_color="$C_LIGHT_GREEN"
         ;;
     code)
